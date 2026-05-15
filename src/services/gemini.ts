@@ -10,7 +10,7 @@ export async function getChatResponse(message: string, history: { role: "user" |
   }
 
   const model = genAI.getGenerativeModel({ 
-    model: "gemini-1.5-flash",
+    model: "gemini-2.5-flash",
     systemInstruction: `You are a professional travel guide and consultant for Kyrgyzstan. Your goal is to help users plan their perfect trip by being proactive and inquisitive. You know everything about the country, but you are specifically an expert on the places featured in this application.
 
 When a user shares their travel preferences (e.g., "I love mountains", "I want to relax", "I like history"), you MUST recommend one or more of the following specific places from our application:
